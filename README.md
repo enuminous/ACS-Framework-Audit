@@ -2,6 +2,8 @@
 
 Asymmetric Codependent Systems: research manuscripts, mathematical notes, computational checks, and preserved experimental records.
 
+**[Open the interactive ACS Framework website](https://tensorrent.github.io/ACS-Framework/)** for the documentary, claim ledger, figures, and canonical paper archive.
+
 ## Start here
 
 - **Read the current findings:** [24 September publication](docs/publication/2026-09-24/README.md) — two consolidated papers, amendments to 33 earlier manuscripts, and the verification record.
