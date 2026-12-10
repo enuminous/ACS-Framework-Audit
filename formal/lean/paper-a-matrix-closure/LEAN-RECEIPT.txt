@@ -1,0 +1,9 @@
+2026-12-10T15:43:38Z
+Command: lean MatrixClosure.lean
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+2e4df67943c5f5ed0288feb0a8165c88f3be80c69d5584ef568a99d7cf358c2f  MatrixClosure.lean
+'ACSPaperA.trace_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACSPaperA.skewHermitian_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+real 1.23
+user 0.99
+sys 0.41

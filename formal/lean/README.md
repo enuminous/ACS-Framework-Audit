@@ -16,3 +16,7 @@ With Lean 4.35.0 installed, run from this directory:
 LEAN-CHECKS.txt records the version, compiler output and axiom checks. Standard Lean axioms (propext, choice and quotient soundness where shown) are distinguished from unproved placeholders; no theorem depends on sorryAx.
 
 Sources: [ACS Framework](https://github.com/tensorrent/ACS-Framework), [Rubinstein outline](https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/rh-outline.pdf), [Holtz preprint](https://arxiv.org/abs/2612.03144), and [Sernau’s existing Lean development](https://github.com/lsernau/grh-lean).
+
+## Paper A matrix closure follow-up
+
+[Two further Lean checks](paper-a-matrix-closure/README.md) prove that a finite matrix commutator is traceless over a commutative ring, and that skew-Hermitian matrices are closed under commutation given the stated scalar conjugation laws. These checks do not assert uniqueness of the embedding, compatibility of a proposed map with an independent bracket, or a physics claim.
