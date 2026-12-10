@@ -40,6 +40,15 @@
       "detail": "Formal disclosure of Bradley Wallace's 5,000–6,000 hours of solo research and voice-directed Analog MoE assistive workflow (dyslexia/ADHD accommodation), coupled with an offline-verified documentary site (vendored Three.js 0.186.1 + KaTeX 0.19.0, SHA-pinned CI, and Playwright desktop/mobile light/dark smoke gates).",
       "pdf": "papers/updates/ACS_Condensate_Carrier_Boundary.pdf",
       "tex": "papers/updates/ACS_Condensate_Carrier_Boundary.tex"
+    },
+    {
+      "date": "2026-12-10",
+      "phase": "Paper B research continuation",
+      "title": "A separating seventh observation and a new seven-reading collision",
+      "detail": "Intervals separate two synthetic six-reading fixture pairs once the seventh observation is added. A new independent synthetic pair agrees on the seven specified readings at target ordinate gap 5 × 10⁻¹⁰. This is finite evidence for the specified observation map, not an RH proof or a universal measurement ceiling.",
+      "path": "updates/2026-12-10-paper-b.html",
+      "pdf": "papers/core_trilogy/Riemann_Spectral_Critical_Line.pdf",
+      "tex": "papers/core_trilogy/Riemann_Spectral_Critical_Line.tex"
     }
   ]
 }

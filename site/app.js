@@ -653,7 +653,8 @@ function renderTimeline(events) {
       <h3 class="timeline-title">${ev.title}</h3>
       <p class="timeline-summary">${ev.detail}</p>
       <div class="paper-links">
-        <a class="btn-link primary" href="${ev.pdf}">Primary PDF</a>
+        ${ev.path ? `<a class="btn-link primary" href="${ev.path}">Dated research note</a>` : ''}
+        <a class="btn-link${ev.path ? '' : ' primary'}" href="${ev.pdf}">Primary PDF</a>
         <a class="btn-link" href="${ev.tex}">LaTeX</a>
       </div>
     </article>

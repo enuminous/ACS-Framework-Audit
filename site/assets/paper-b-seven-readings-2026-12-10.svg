@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 542" role="img" aria-labelledby="fig-title fig-desc">
+  <title id="fig-title">Target-ordinate gaps and within-pair seventh-reading separation</title>
+  <desc id="fig-desc">Target gaps for certified collisions: F1 is 1.0 times ten to the minus eight, F2 is 1.85 times ten to the minus eight, F3 is five times ten to the minus ten. Seventh-reading difference modulus within F1 is near 1.811 times ten to the minus fifteen, and within F2 near 3.433 times ten to the minus fifteen. F3 matches all seven readings.</desc>
+  <rect width="640" height="542" rx="13" fill="#edf1f8"/>
+  <g font-family="system-ui,sans-serif" fill="#13243e">
+    <rect x="14" y="14" width="612" height="234" rx="14" fill="#fff" stroke="#c6d3e5"/>
+    <text x="36" y="49" fill="#315579" font-size="16" font-weight="760" letter-spacing="1.05">01 / CERTIFIED COLLISIONS</text>
+    <text x="36" y="83" font-size="23" font-weight="740">Target-ordinate gap between</text>
+    <text x="36" y="111" font-size="23" font-weight="740">certified colliding configurations</text>
+    <path d="M36 135h568 M36 170h568 M36 204h568" stroke="#e0e7f1"/>
+    <circle cx="47" cy="154" r="5.7" fill="#066c8a"/>
+    <path d="m47 181 7 7-7 7-7-7z" fill="#a44b11"/>
+    <path d="m47 215 7 13H40z" fill="#5d449e"/>
+    <g font-size="17">
+      <text x="63" y="160" font-weight="740">F1</text><text x="103" y="160">Matches six readings</text><text x="585" y="160" text-anchor="end" font-weight="740">1.0 × 10⁻⁸</text>
+      <text x="63" y="194" font-weight="740">F2</text><text x="103" y="194">Matches six readings</text><text x="585" y="194" text-anchor="end" font-weight="740">1.85 × 10⁻⁸</text>
+      <text x="63" y="228" font-weight="740">F3</text><text x="103" y="228">Matches all seven readings</text><text x="585" y="228" text-anchor="end" font-weight="740">5 × 10⁻¹⁰</text>
+    </g>
+    <rect x="14" y="260" width="612" height="268" rx="14" fill="#13243e" stroke="#203e60"/>
+    <text x="36" y="296" fill="#9ddce7" font-size="16" font-weight="760" letter-spacing="1.05">02 / WITHIN-PAIR CONTRAST</text>
+    <text x="36" y="332" fill="#fff" font-size="21" font-weight="740">Seventh-reading separation modulus</text>
+    <text x="36" y="359" fill="#d6e9f6" font-size="18">at x = 477, carrier 182.87</text>
+    <line x1="61" x2="569" y1="425" y2="425" stroke="#9cb6d0" stroke-width="2"/>
+    <path d="M61 414v24 M188 420v10 M315 420v10 M442 420v10 M569 420v10" stroke="#9cb6d0"/>
+    <g font-size="15" text-anchor="middle" fill="#d6e9f6">
+      <text x="61" y="456" font-weight="750">0</text><text x="188" y="456">1</text><text x="315" y="456">2</text><text x="442" y="456">3</text><text x="569" y="456">4</text>
+      <text x="315" y="486" font-size="17">Readout difference modulus (×10⁻¹⁵)</text>
+    </g>
+    <path d="M291 403v16 M497 403v15" stroke="#aabed3" stroke-width="2"/>
+    <circle cx="291" cy="425" r="5.7" fill="#73def2"/>
+    <path d="m497 418 7 7-7 7-7-7z" fill="#ffad79"/>
+    <text x="291" y="397" font-size="17" text-anchor="middle" fill="#91e6f5" font-weight="740">F1</text>
+    <text x="497" y="397" font-size="17" text-anchor="middle" fill="#ffbf98" font-weight="740">F2</text>
+    <text x="36" y="512" fill="#bbd5e8" font-size="15">F3 matches the seventh reading as well; not plotted.</text>
+  </g>
+</svg>

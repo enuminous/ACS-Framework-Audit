@@ -111,11 +111,11 @@
     {
       "id": "PB-01",
       "domain": "Paper B · Riemann Spectral",
-      "claim": "RH ⇒ uniform stationarity of F_N(x) and σ = 1/2 as unique center manifold (pure rotation)",
+      "claim": "Under RH, common critical-line normalization leaves bounded, finite oscillatory sums",
       "tier": "T2",
       "axis": "INVARIANT",
-      "metric": "α(2,001,052 zeros) = +0.001259; off-line injection recovers α = 2σ − 1 within 1.5%",
-      "scope": "Forward implication proved via AM–GM; converse is conditional on a minimum-gap bound verified only to N = 200 (does not prove RH).",
+      "metric": "After common normalization the residual mode factor is exp((σ − 1/2)u), which is constant in magnitude at σ = 1/2.",
+      "scope": "Fixed finite sums only. The former minimum-gap-based stationarity converse is withdrawn. This does not infer actual real parts from ordinates alone, provide a growing-height or infinite-sum bound, or prove RH.",
       "script": "code/acs_codebase/src/paper_b/renormalized_stability.py",
       "pdf": "papers/core_trilogy/Riemann_Spectral_Critical_Line.pdf",
       "tex": "papers/core_trilogy/Riemann_Spectral_Critical_Line.tex"
@@ -123,7 +123,7 @@
     {
       "id": "PB-02",
       "domain": "Paper B · Riemann Spectral",
-      "claim": "Wronskian W[f,g] = f'g − g'f is a Lie bracket but fails the Leibniz Poisson rule by −fgh'",
+      "claim": "Wronskian W[f,g] = fg' − f'g is a Lie bracket but fails the Leibniz Poisson rule by −fgh'",
       "tier": "T2",
       "axis": "FALSIFIED",
       "metric": "W[fg,h] − (fW[g,h] + gW[f,h]) = −fgh' exact",

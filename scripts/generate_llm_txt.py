@@ -2,7 +2,7 @@
 """Generate deterministic llm.txt and llms.txt structured corpus files for AI/LLM ingestion.
 
 Combines the canonical 35-paper catalog (papers/catalog.json), the audited T1-T4 claim and
-elimination ledger (site/data/claims.json), the 5-phase research timeline (site/data/timeline.json),
+elimination ledger (site/data/claims.json), the dated research timeline (site/data/timeline.json),
 the F-1..F-23 falsification register, the Q1..Q7 strip-mine results, the 8 structural invariables,
 and the full machine-parseable JSON payload into:
   - llm.txt (repository root)
@@ -62,7 +62,7 @@ INVARIABLES = [
 FALSIFICATIONS_REGISTER = [
     {"id": "F-1", "claim": "ad^3 = 2*ad for integer eigenvalues", "mechanism": "Requires eigenvalue lambda = 1/sqrt(2); actual sl(4,R) B-L generator satisfies ad^3 = (16/9)*ad."},
     {"id": "F-2", "claim": "Universal 2pi holonomy inversion across all ACS domains", "mechanism": "sl(4,R) adjoint spectrum {0(x9), +-4/3(x3)} is real/hyperbolic, so ||exp(2pi ad)|| approx e^{8pi/3} approx 4348.5 != 1. 2pi spinor closure is representation-specific to SU(2)."},
-    {"id": "F-3", "claim": "Wronskian W[f,g] = f'g - g'f is a canonical Poisson bracket", "mechanism": "Fails the Leibniz rule by an exact remainder: W[fg,h] - (fW[g,h] + gW[f,h]) = -fgh', refuting the early plasma-Hamiltonian reading."},
+    {"id": "F-3", "claim": "Wronskian W[f,g] = fg' - f'g is a canonical Poisson bracket", "mechanism": "Fails the Leibniz rule by an exact remainder: W[fg,h] - (fW[g,h] + gW[f,h]) = -fgh', refuting the early plasma-Hamiltonian reading."},
     {"id": "F-4", "claim": "IR Pythagorean lattice imprint on PDG particle masses (N1)", "mechanism": "Monte Carlo z-scores z in [-0.7, +0.3] vs PDG masses — clean statistical null."},
     {"id": "F-5", "claim": "Intrinsic algebraic chirality without physical unitarity input", "mechanism": "Chirality bias vanishes under covariant conjugation; unitarity enters via complexification J(T) = i*sym(T) + anti(T)."},
     {"id": "F-6", "claim": "Killing form alone selects Lorentzian (3,1) signature / EM as torsion annihilator", "mechanism": "Cartan involution != parity involution; torsion sector Sym_0(4) has centralizer {0} in sl(4,R)."},
@@ -140,7 +140,7 @@ def build_llm_text() -> str:
         "   - **T4 (Explicitly Falsified)**: Refuted by symbolic proof, counterexample, or numerical kill test. Recorded permanently in the append-only Elimination Ledger.",
         "   - **Rule**: Tiers never promote automatically. Never present a `T3` numerical observation as a `T2` theorem.",
         "2. **Explicit Non-Claims (Never Overclaim)**:",
-        "   - **Riemann Hypothesis**: The ACS Framework **does not prove the Riemann Hypothesis** and **constructs no Hilbert–Pólya operator**. Paper B proves `RH => stationarity` (T2), while the converse depends on a minimum-gap bound checked only to `N = 200`.",
+        "   - **Riemann Hypothesis**: The ACS Framework **does not prove the Riemann Hypothesis** and **constructs no Hilbert–Pólya operator**. Under RH, common critical-line normalization leaves bounded, finite oscillatory sums (T2). The former minimum-gap-based stationarity converse is withdrawn. This does not identify actual real parts from ordinates alone or establish a growing-height or infinite-sum bound.",
         "   - **`sl(3,R)` Selection**: The selection of `sl(3,R)` inside `sl(4,R)` (`D(sl(3,R)) = 1.4e-16` vs `>= 0.49` across 50,000 random `Gr(8,15)` subspaces) is **T3 numerical**, not an analytical uniqueness proof. Pure rank-2 signature selection (`N2`) has an explicit counterexample in the exceptional Lie algebra `G_2` (dim 14).",
         "   - **24 September 2026 Consolidations & Withdrawals**:",
         "     - The complete scalar action has **68 real coordinates** and **17 quartics**, of which **6 vanish on the neutral slice** (`ACS_Action_Identifiability.pdf`, T1). Physical masses require the kinetic metric.",
@@ -232,6 +232,8 @@ def build_llm_text() -> str:
             f"  - Detail: {ev['detail']}",
             f"  - Primary PDF: `{SITE_URL}/{ev['pdf']}` | LaTeX: `{SITE_URL}/{ev['tex']}`",
         ]
+        if ev.get('path'):
+            lines.append(f"  - Dated research note and figure: `{SITE_URL}/{ev['path']}`")
 
     lines += [
         "",

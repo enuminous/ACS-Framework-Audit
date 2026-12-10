@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paper B research note · December 10, 2026 · ACS Framework</title>
+  <meta name="description" content="Interval checks on synthetic inverse problems: two six-reading collisions, a separating seventh observation, and a new seven-reading collision. A dated ACS Paper B note, not an RH proof.">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="./paper-b-note.css">
+</head>
+<body class="pb-note">
+  <header class="pb-header">
+    <div class="pb-wrap">
+      <a class="pb-brand" href="../index.html#trilogy"><span aria-hidden="true">ACS</span> Framework</a>
+      <nav aria-label="Research navigation">
+        <a href="../index.html#trilogy">Core Spine</a>
+        <a href="../index.html#pipeline">Verification</a>
+      </nav>
+    </div>
+  </header>
+  <main class="pb-wrap">
+    <section class="pb-hero">
+      <p class="pb-kicker">Research continuation <span aria-hidden="true">/</span> <time datetime="2026-12-10">December 10, 2026</time></p>
+      <h1>What changes when you add a seventh reading?</h1>
+      <p class="pb-lede">A seventh complex observation separates the two members within each of two previously matching pairs. An independent synthetic pair still agreed on all seven specified readings. Both results matter: a useful new reading is not a uniqueness guarantee.</p>
+      <p class="pb-byline">Bradley Wallace · Asymptotic Compatibility Synthesis · Paper B</p>
+      <div class="pb-bounds"><strong>Scope.</strong> These are interval-certified computations on finite synthetic inputs for a specified observation map. They are not measurements of zeta zeros, a noise-floor estimate, a universal limit, or a proof of the Riemann Hypothesis.</div>
+    </section>
+
+    <section class="pb-body" aria-labelledby="pb-observations">
+      <h2 id="pb-observations">Two checks, two different questions</h2>
+      <div class="pb-layout">
+        <div class="pb-steps">
+          <article>
+            <div class="pb-step"><span>01</span> Discriminate</div>
+            <h3>Separate two archived pairs</h3>
+            <p>The two members within each of two synthetic fixture pairs (F1 and F2) agree under six prescribed complex readings. Their target ordinate gaps are <strong>1.0 × 10<sup>−8</sup></strong> and <strong>1.85 × 10<sup>−8</sup></strong>, respectively. Add the observation at <strong><i>x</i> = 477</strong>, with carrier <strong>182.87</strong>: the seventh readout differs within each pair.</p>
+            <dl class="pb-data">
+              <div><dt>Gap 1.0 × 10<sup>−8</sup></dt><dd>[1.80859, 1.81322] × 10<sup>−15</sup></dd></div>
+              <div><dt>Gap 1.85 × 10<sup>−8</sup></dt><dd>[3.43300, 3.43356] × 10<sup>−15</sup></dd></div>
+            </dl>
+            <p class="pb-small">The listed intervals enclose the modulus of the difference between the seventh complex readouts of the two members within each pair. Both exclude zero.</p>
+          </article>
+          <article>
+            <div class="pb-step"><span>02</span> Test uniqueness</div>
+            <h3>Find a new seven-reading collision</h3>
+            <p>A separate synthetic pair (F3) agrees under the seven prescribed readings. An interval existence certificate establishes a matching configuration, not just overlapping approximations. Its target ordinate gap is <strong>5 × 10<sup>−10</sup></strong>. It is not a reuse of either archived pair.</p>
+            <p class="pb-small">This demonstrates non-uniqueness for these fixtures and this observation map, not for every possible finite observation scheme.</p>
+          </article>
+        </div>
+        <figure class="pb-figure">
+          <img src="../assets/paper-b-seven-readings-2026-12-10.svg" alt="Panel 1 lists target-ordinate gaps for certified collisions F1, F2 and F3. Panel 2 plots the nonzero seventh-reading separation between members within F1 and within F2 on a zero-based axis. F3 agrees on all seven readings." width="640" height="542">
+          <figcaption>Target-ordinate gap and seventh-reading separation are different quantities, not a shared scale. Panel 1 lists target values; panel 2 plots interval midpoints. Exact separation bounds are in the text.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="pb-body pb-record" aria-labelledby="pb-receipts">
+      <h2 id="pb-receipts">Verification record</h2>
+      <p>All five archived interval checks passed again after verification of the 179-file archive manifest on December 10. The new seven-reading fixture was checked independently of the archived pairs.</p>
+      <dl>
+        <dt>Archived evidence SHA-256</dt>
+        <dd><code>9e9db188969718367cbe8b52cb2ba49aa1f184648f437f7b37e629bd480b3fbd</code></dd>
+      </dl>
+      <p>The digest identifies the audited archive. It is not a new seal for the original manuscripts, and it does not imply that every present repository file matches that earlier publication receipt.</p>
+    </section>
+
+    <section class="pb-body pb-scope" aria-labelledby="pb-scope">
+      <h2 id="pb-scope">How this relates to Paper B</h2>
+      <p>Under RH and the paper’s common normalization, a fixed finite sum over actual nontrivial zeros on the critical line has only oscillatory residual modes and is bounded. That forward statement does not recover an actual zero’s real part from ordinate-only data and does not establish a growing-height or infinite-sum bound. The former minimum-gap-based stationarity converse is withdrawn.</p>
+      <p>This synthetic test does not supply a spectral identification or construct a Hilbert–Pólya operator. The original paper remains in the archive.</p>
+      <div class="pb-links">
+        <a href="../papers/core_trilogy/Riemann_Spectral_Critical_Line.pdf">Read the original Paper B PDF</a>
+        <a href="../papers/core_trilogy/Riemann_Spectral_Critical_Line.tex">View original LaTeX</a>
+      </div>
+    </section>
+  </main>
+  <footer class="pb-footer"><div class="pb-wrap"><a href="../index.html#trilogy">Return to ACS Core Spine</a><span>December 2026 · Dated research note</span></div></footer>
+</body>
+</html>

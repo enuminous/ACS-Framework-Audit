@@ -35,7 +35,7 @@ The ACS Framework investigates how two mutually-constraining fields — **Form**
    - **T4 (Explicitly Falsified)**: Refuted by symbolic proof, counterexample, or numerical kill test. Recorded permanently in the append-only Elimination Ledger.
    - **Rule**: Tiers never promote automatically. Never present a `T3` numerical observation as a `T2` theorem.
 2. **Explicit Non-Claims (Never Overclaim)**:
-   - **Riemann Hypothesis**: The ACS Framework **does not prove the Riemann Hypothesis** and **constructs no Hilbert–Pólya operator**. Paper B proves `RH => stationarity` (T2), while the converse depends on a minimum-gap bound checked only to `N = 200`.
+   - **Riemann Hypothesis**: The ACS Framework **does not prove the Riemann Hypothesis** and **constructs no Hilbert–Pólya operator**. Under RH, common critical-line normalization leaves bounded, finite oscillatory sums (T2). The former minimum-gap-based stationarity converse is withdrawn. This does not identify actual real parts from ordinates alone or establish a growing-height or infinite-sum bound.
    - **`sl(3,R)` Selection**: The selection of `sl(3,R)` inside `sl(4,R)` (`D(sl(3,R)) = 1.4e-16` vs `>= 0.49` across 50,000 random `Gr(8,15)` subspaces) is **T3 numerical**, not an analytical uniqueness proof. Pure rank-2 signature selection (`N2`) has an explicit counterexample in the exceptional Lie algebra `G_2` (dim 14).
    - **24 September 2026 Consolidations & Withdrawals**:
      - The complete scalar action has **68 real coordinates** and **17 quartics**, of which **6 vanish on the neutral slice** (`ACS_Action_Identifiability.pdf`, T1). Physical masses require the kinetic metric.
@@ -120,15 +120,15 @@ The ACS Framework investigates how two mutually-constraining fields — **Form**
 - **Canonical PDF**: `https://tensorrent.github.io/ACS-Framework/papers/core_trilogy/Palatini_Gauge_Attractor.pdf`
 - **LaTeX Source**: `https://tensorrent.github.io/ACS-Framework/papers/core_trilogy/Palatini_Gauge_Attractor.tex`
 
-### [PB-01] RH ⇒ uniform stationarity of F_N(x) and σ = 1/2 as unique center manifold (pure rotation)
+### [PB-01] Under RH, common critical-line normalization leaves bounded, finite oscillatory sums
 - **Tier**: `T2` (INVARIANT) | **Domain**: Paper B · Riemann Spectral
-- **Metric / Identity**: `α(2,001,052 zeros) = +0.001259; off-line injection recovers α = 2σ − 1 within 1.5%`
-- **Scope & Boundary**: Forward implication proved via AM–GM; converse is conditional on a minimum-gap bound verified only to N = 200 (does not prove RH).
+- **Metric / Identity**: `After common normalization the residual mode factor is exp((σ − 1/2)u), which is constant in magnitude at σ = 1/2.`
+- **Scope & Boundary**: Fixed finite sums only. The former minimum-gap-based stationarity converse is withdrawn. This does not infer actual real parts from ordinates alone, provide a growing-height or infinite-sum bound, or prove RH.
 - **Verification Script**: `code/acs_codebase/src/paper_b/renormalized_stability.py`
 - **Canonical PDF**: `https://tensorrent.github.io/ACS-Framework/papers/core_trilogy/Riemann_Spectral_Critical_Line.pdf`
 - **LaTeX Source**: `https://tensorrent.github.io/ACS-Framework/papers/core_trilogy/Riemann_Spectral_Critical_Line.tex`
 
-### [PB-02] Wronskian W[f,g] = f'g − g'f is a Lie bracket but fails the Leibniz Poisson rule by −fgh'
+### [PB-02] Wronskian W[f,g] = fg' − f'g is a Lie bracket but fails the Leibniz Poisson rule by −fgh'
 - **Tier**: `T2` (FALSIFIED) | **Domain**: Paper B · Riemann Spectral
 - **Metric / Identity**: `W[fg,h] − (fW[g,h] + gW[f,h]) = −fgh' exact`
 - **Scope & Boundary**: Disproves the earlier plasma-Hamiltonian symplectic reading (F-3); any symplectic structure must live on mode-amplitude space.
@@ -232,7 +232,7 @@ The ACS Framework investigates how two mutually-constraining fields — **Form**
 
 - **F-1 — ad^3 = 2*ad for integer eigenvalues**: Requires eigenvalue lambda = 1/sqrt(2); actual sl(4,R) B-L generator satisfies ad^3 = (16/9)*ad.
 - **F-2 — Universal 2pi holonomy inversion across all ACS domains**: sl(4,R) adjoint spectrum {0(x9), +-4/3(x3)} is real/hyperbolic, so ||exp(2pi ad)|| approx e^{8pi/3} approx 4348.5 != 1. 2pi spinor closure is representation-specific to SU(2).
-- **F-3 — Wronskian W[f,g] = f'g - g'f is a canonical Poisson bracket**: Fails the Leibniz rule by an exact remainder: W[fg,h] - (fW[g,h] + gW[f,h]) = -fgh', refuting the early plasma-Hamiltonian reading.
+- **F-3 — Wronskian W[f,g] = fg' - f'g is a canonical Poisson bracket**: Fails the Leibniz rule by an exact remainder: W[fg,h] - (fW[g,h] + gW[f,h]) = -fgh', refuting the early plasma-Hamiltonian reading.
 - **F-4 — IR Pythagorean lattice imprint on PDG particle masses (N1)**: Monte Carlo z-scores z in [-0.7, +0.3] vs PDG masses — clean statistical null.
 - **F-5 — Intrinsic algebraic chirality without physical unitarity input**: Chirality bias vanishes under covariant conjugation; unitarity enters via complexification J(T) = i*sym(T) + anti(T).
 - **F-6 — Killing form alone selects Lorentzian (3,1) signature / EM as torsion annihilator**: Cartan involution != parity involution; torsion sector Sym_0(4) has centralizer {0} in sl(4,R).
@@ -429,6 +429,10 @@ The ACS Framework investigates how two mutually-constraining fields — **Form**
 - **2026-09-29 → 2026-10-30 · Provenance Disclosure & Documentary Site — Author Provenance, Analog MoE Disclosure & Self-Contained Documentary Site**
   - Detail: Formal disclosure of Bradley Wallace's 5,000–6,000 hours of solo research and voice-directed Analog MoE assistive workflow (dyslexia/ADHD accommodation), coupled with an offline-verified documentary site (vendored Three.js 0.186.1 + KaTeX 0.19.0, SHA-pinned CI, and Playwright desktop/mobile light/dark smoke gates).
   - Primary PDF: `https://tensorrent.github.io/ACS-Framework/papers/updates/ACS_Condensate_Carrier_Boundary.pdf` | LaTeX: `https://tensorrent.github.io/ACS-Framework/papers/updates/ACS_Condensate_Carrier_Boundary.tex`
+- **2026-12-10 · Paper B research continuation — A separating seventh observation and a new seven-reading collision**
+  - Detail: Intervals separate two synthetic six-reading fixture pairs once the seventh observation is added. A new independent synthetic pair agrees on the seven specified readings at target ordinate gap 5 × 10⁻¹⁰. This is finite evidence for the specified observation map, not an RH proof or a universal measurement ceiling.
+  - Primary PDF: `https://tensorrent.github.io/ACS-Framework/papers/core_trilogy/Riemann_Spectral_Critical_Line.pdf` | LaTeX: `https://tensorrent.github.io/ACS-Framework/papers/core_trilogy/Riemann_Spectral_Critical_Line.tex`
+  - Dated research note and figure: `https://tensorrent.github.io/ACS-Framework/updates/2026-12-10-paper-b.html`
 
 ---
 
@@ -631,11 +635,11 @@ The ACS Framework investigates how two mutually-constraining fields — **Form**
     {
       "id": "PB-01",
       "domain": "Paper B · Riemann Spectral",
-      "claim": "RH ⇒ uniform stationarity of F_N(x) and σ = 1/2 as unique center manifold (pure rotation)",
+      "claim": "Under RH, common critical-line normalization leaves bounded, finite oscillatory sums",
       "tier": "T2",
       "axis": "INVARIANT",
-      "metric": "α(2,001,052 zeros) = +0.001259; off-line injection recovers α = 2σ − 1 within 1.5%",
-      "scope": "Forward implication proved via AM–GM; converse is conditional on a minimum-gap bound verified only to N = 200 (does not prove RH).",
+      "metric": "After common normalization the residual mode factor is exp((σ − 1/2)u), which is constant in magnitude at σ = 1/2.",
+      "scope": "Fixed finite sums only. The former minimum-gap-based stationarity converse is withdrawn. This does not infer actual real parts from ordinates alone, provide a growing-height or infinite-sum bound, or prove RH.",
       "script": "code/acs_codebase/src/paper_b/renormalized_stability.py",
       "pdf": "papers/core_trilogy/Riemann_Spectral_Critical_Line.pdf",
       "tex": "papers/core_trilogy/Riemann_Spectral_Critical_Line.tex"
@@ -643,7 +647,7 @@ The ACS Framework investigates how two mutually-constraining fields — **Form**
     {
       "id": "PB-02",
       "domain": "Paper B · Riemann Spectral",
-      "claim": "Wronskian W[f,g] = f'g − g'f is a Lie bracket but fails the Leibniz Poisson rule by −fgh'",
+      "claim": "Wronskian W[f,g] = fg' − f'g is a Lie bracket but fails the Leibniz Poisson rule by −fgh'",
       "tier": "T2",
       "axis": "FALSIFIED",
       "metric": "W[fg,h] − (fW[g,h] + gW[f,h]) = −fgh' exact",
@@ -798,7 +802,7 @@ The ACS Framework investigates how two mutually-constraining fields — **Form**
     },
     {
       "id": "F-3",
-      "claim": "Wronskian W[f,g] = f'g - g'f is a canonical Poisson bracket",
+      "claim": "Wronskian W[f,g] = fg' - f'g is a canonical Poisson bracket",
       "mechanism": "Fails the Leibniz rule by an exact remainder: W[fg,h] - (fW[g,h] + gW[f,h]) = -fgh', refuting the early plasma-Hamiltonian reading."
     },
     {
@@ -984,6 +988,15 @@ The ACS Framework investigates how two mutually-constraining fields — **Form**
       "detail": "Formal disclosure of Bradley Wallace's 5,000–6,000 hours of solo research and voice-directed Analog MoE assistive workflow (dyslexia/ADHD accommodation), coupled with an offline-verified documentary site (vendored Three.js 0.186.1 + KaTeX 0.19.0, SHA-pinned CI, and Playwright desktop/mobile light/dark smoke gates).",
       "pdf": "papers/updates/ACS_Condensate_Carrier_Boundary.pdf",
       "tex": "papers/updates/ACS_Condensate_Carrier_Boundary.tex"
+    },
+    {
+      "date": "2026-12-10",
+      "phase": "Paper B research continuation",
+      "title": "A separating seventh observation and a new seven-reading collision",
+      "detail": "Intervals separate two synthetic six-reading fixture pairs once the seventh observation is added. A new independent synthetic pair agrees on the seven specified readings at target ordinate gap 5 × 10⁻¹⁰. This is finite evidence for the specified observation map, not an RH proof or a universal measurement ceiling.",
+      "path": "updates/2026-12-10-paper-b.html",
+      "pdf": "papers/core_trilogy/Riemann_Spectral_Critical_Line.pdf",
+      "tex": "papers/core_trilogy/Riemann_Spectral_Critical_Line.tex"
     }
   ],
   "papers_catalog": [
