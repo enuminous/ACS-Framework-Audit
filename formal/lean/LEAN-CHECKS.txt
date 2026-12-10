@@ -1,0 +1,22 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+
+ACSProofs.lean
+'ACS.wronskian_first_slot_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACS.wronskian_not_first_slot_leibniz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACS.firstJet_counterexample' does not depend on any axioms
+'ACS.ps_exponent_subgroup' depends on axioms: [propext, Quot.sound]
+'ACS.octave_omitted' depends on axioms: [propext, Quot.sound]
+
+DependencyAudit.lean
+'ACS.DependencyAudit.symmetricExpression_not_commutator' does not depend on any axioms
+'ACS.DependencyAudit.fourthBracket_value' does not depend on any axioms
+'ACS.DependencyAudit.fourthBracket_nonzero' does not depend on any axioms
+'ACS.DependencyAudit.swappingDirectedReadouts' depends on axioms: [propext]
+
+WeightedRampCore.lean
+'ACSPublicBridgeCore.weighted_ramp_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACSPublicBridgeCore.weighted_ramp_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+WeightedRampRat.lean
+'ACSPublicBridge.weighted_ramp_term_rat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACSPublicBridge.weighted_ramp_sum_rat' depends on axioms: [propext, Classical.choice, Quot.sound]

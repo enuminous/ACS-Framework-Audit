@@ -10,6 +10,7 @@ Asymmetric Codependent Systems: research manuscripts, mathematical notes, comput
 - **Find a paper:** [complete paper catalog](papers/README.md) — all 35 canonical manuscripts, with direct PDF and LaTeX links, grouped by topic.
 - **Explore the evidence:** [documentation index](docs/README.md) — current results, historical records, corrections, and research queues.
 - **Run the checks:** [reproduction guide](docs/REPRODUCTION.md) and [code directory guide](code/README.md).
+- **Check selected lemmas in Lean:** [Lean source and check receipt](formal/lean/README.md) (Lean 4.35.0; scoped algebra and counterexamples).
 - **Find unfinished work:** [branch index and cleanup audit](docs/BRANCHES.md) — open PRs, unmerged research, and recoverable retired branches.
 
 ## Current publication
