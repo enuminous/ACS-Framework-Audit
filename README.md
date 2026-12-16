@@ -4,6 +4,8 @@ Asymmetric Codependent Systems: research manuscripts, mathematical notes, comput
 
 **[Open the interactive ACS Framework website](https://tensorrent.github.io/ACS-Framework/)** for the documentary, claim ledger, figures, and canonical paper archive.
 
+**Technical disclosure:** [AISO deterministic event ordering and verification gaps](https://tensorrent.github.io/ACS-Framework/disclosures/aiso-gsm/), by Bradley Wallace.
+
 ## Start here
 
 - **Read the current findings:** [24 September publication](docs/publication/2026-09-24/README.md) — two consolidated papers, amendments to 33 earlier manuscripts, and the verification record.
