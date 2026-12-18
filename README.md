@@ -9,6 +9,7 @@ Asymmetric Codependent Systems: research manuscripts, mathematical notes, comput
 ## Latest independent audit
 
 - **Monolithic Zoo Audit — 17 December 2026:** [full audit report](docs/audits/2026-12-17-monolithic-zoo-audit.md). Disposition: conditional research acceptance; current publication integrity failure; independent assurance withheld pending remediation and fresh execution.
+- **Monolithic Research Assessment — 17 December 2026:** [qualitative assessment of ACS](docs/assessments/2026-12-17-monolithic-assessment-of-acs.md). Recommends continued technical engagement, claim traceability, and adversarial replication; it is not a new test run or certification.
 
 ## Start here
 
