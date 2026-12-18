@@ -103,9 +103,9 @@ These are separately registered decision procedures; they do not change the hist
 |---|---|---|
 | CHIMERA | **NOT_APPLICABLE** | No ACS target case was supplied with Chimera's ordered failure-mode tags, fallback U, K requirements, and typed metadata/notes/warning contract. |
 | CIRCUS | **UNRESOLVED** | The ACS report has a clear release-gate outcome, but no complete native Circus report lists for pipeline, dependencies, risks, and checks were supplied. Encode the actual CI report and verify FAIL precedence, check completeness, and provenance fields. |
-| ZOO-MONSTER | **NOT_APPLICABLE** | No ACS preregistered robustness report with Monster's registered conditions, matched baseline, violation list, missing cells, and threshold intervals was identified. |
-| WOODPECKER | **UNRESOLVED** | ACS includes ablations and negative controls, but no single case was shown to satisfy Woodpecker's frozen preregistration, proxy-leakage, preserved-condition, metric-direction, and exact-threshold requirements. Select one ablation and supply the complete source-linked record. |
 | NIGHTINGALE / NIGHTENGALE | **NOT_APPLICABLE** | No ACS ALE/recursive effect-tree analysis was identified. The extension's formalized branch-control projection does not make it a general-purpose audit of all numerical research. |
+| WOODPECKER | **UNRESOLVED** | ACS includes ablations and negative controls, but no single case was shown to satisfy Woodpecker's frozen preregistration, proxy-leakage, preserved-condition, metric-direction, and exact-threshold requirements. Select one ablation and supply the complete source-linked record. |
+| ZOO-MONSTER | **NOT_APPLICABLE** | No ACS preregistered robustness report with Monster's registered conditions, matched baseline, violation list, missing cells, and threshold intervals was identified. |
 
 The Zoo documentation states that the extension checks cover bounded decision stages, not full implementations: arbitrary JSON decoding/coercion, floating-point behavior, numerical ALE/bootstrap pipelines, and scientific adequacy remain outside the corresponding formalized scopes.
 
