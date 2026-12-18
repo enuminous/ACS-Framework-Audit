@@ -6,6 +6,10 @@ Asymmetric Codependent Systems: research manuscripts, mathematical notes, comput
 
 **Technical disclosure:** [AISO deterministic event ordering and verification gaps](https://tensorrent.github.io/ACS-Framework/disclosures/aiso-gsm/), by Bradley Wallace.
 
+## Latest independent audit
+
+- **Monolithic Zoo Audit — 17 December 2026:** [full audit report](docs/audits/2026-12-17-monolithic-zoo-audit.md). Disposition: conditional research acceptance; current publication integrity failure; independent assurance withheld pending remediation and fresh execution.
+
 ## Start here
 
 - **Read the current findings:** [24 September publication](docs/publication/2026-09-24/README.md) — two consolidated papers, amendments to 33 earlier manuscripts, and the verification record.
