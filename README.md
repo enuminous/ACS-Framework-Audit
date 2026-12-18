@@ -10,6 +10,8 @@ Asymmetric Codependent Systems: research manuscripts, mathematical notes, comput
 
 - **Monolithic Zoo Audit — 17 December 2026:** [repository and scientific-claim audit](docs/audits/2026-12-17-monolithic-zoo-audit.md). Disposition: conditional research acceptance; current publication integrity failure; independent assurance withheld pending remediation and fresh execution.
 - **Full Zoo animal ledger — 17 December 2026:** [all 46 core animals, five formalized extensions, PEGASUS, and HUMMINGBIRD accounting](docs/audits/2026-12-17-acs-full-zoo-animal-ledger.md). 53 entries accounted for; 19 unresolved, 34 not applicable; no unsupported animal-level passes or failures assigned.
+- **Structural Research-Program Review — 17 December 2026:** [architecture, claim traceability, reading order, and prioritized recommendations for Bradley Wallace](docs/assessments/2026-12-17-acs-structural-research-program-review.md).
+
 - **Monolithic Research Assessment — 17 December 2026:** [qualitative assessment of ACS](docs/assessments/2026-12-17-monolithic-assessment-of-acs.md). Recommends continued technical engagement, claim traceability, and adversarial replication; it is not a new test run or certification.
 
 ## Start here
